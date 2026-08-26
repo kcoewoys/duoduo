@@ -1,0 +1,28 @@
+# 环境变量（保留 .env.example 模板）
+.env
+.env.*
+!.env.example
+
+# 编辑器 / 系统 / 工具
+.DS_Store
+.vscode/
+.codex/
+
+# 前端（web/）
+node_modules/
+.nuxt/
+.output/
+.nitro/
+dist/
+*.log
+
+# 测试产物
+coverage/
+test-results/
+playwright-report/
+blob-report/
+
+# 后端（server/）
+server/bin/
+*.test
+*.out

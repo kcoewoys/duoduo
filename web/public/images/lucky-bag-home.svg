@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160">
+  <rect width="160" height="160" rx="31" fill="#ffa39b"/>
+  <circle cx="31" cy="70" r="18" fill="#fff5f3" opacity=".95"/>
+  <circle cx="129" cy="77" r="16" fill="#fff5f3" opacity=".95"/>
+  <path d="M22 68h3m5 0h3m-8 6h3m91 2h3m6 0h3m-8 6h3" stroke="#fa4e48" stroke-width="4" stroke-linecap="round"/>
+  <path d="M36 111c-8 9-12 19-8 26 4 8 17 7 24 0l1-19zM124 111c8 9 12 19 8 26-4 8-17 7-24 0l-1-19z" fill="#ed2f2e"/>
+  <path d="M45 57c7-5 63-5 70 0l-4 58c-1 17-13 28-31 28s-30-11-31-28z" fill="#ee2527"/>
+  <path d="M45 57c7-8 19-12 35-12s28 4 35 12l-8 12c-8 6-54 6-62 0z" fill="#d81719"/>
+  <path d="M50 53c4-16 13-24 30-24s26 8 30 24c-7 4-53 4-60 0Z" fill="#e72421"/>
+  <path d="M49 53c12 5 50 5 62 0" fill="none" stroke="#ffd743" stroke-width="5"/>
+  <path d="M52 59c11 4 45 4 56 0" fill="none" stroke="#ffc31b" stroke-width="3"/>
+  <path d="M75 30c-2 8-1 15 0 22m10-22c2 8 1 15 0 22" stroke="#ffdf42" stroke-width="3"/>
+  <text x="80" y="112" fill="#fff" font-family="sans-serif" font-size="49" font-weight="800" text-anchor="middle">福</text>
+</svg>

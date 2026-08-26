@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 760" role="img" aria-labelledby="title desc">
+  <title id="title">抽福袋使用教程</title>
+  <desc id="desc">依次填写并发布福袋码、一键领取、复制后使用</desc>
+  <rect width="680" height="760" rx="36" fill="#f3fbf6"/>
+  <g font-family="system-ui, PingFang SC, sans-serif" text-anchor="middle">
+    <circle cx="100" cy="145" r="44" fill="#35c873"/><text x="100" y="160" font-size="42" font-weight="800" fill="white">1</text>
+    <rect x="180" y="85" width="400" height="120" rx="24" fill="white" stroke="#9be9b8" stroke-width="4"/>
+    <text x="380" y="138" font-size="30" font-weight="800" fill="#162238">填写福袋码</text><text x="380" y="178" font-size="22" fill="#71809a">点击“立即发布”加入队列</text>
+    <circle cx="100" cy="380" r="44" fill="#35c873"/><text x="100" y="395" font-size="42" font-weight="800" fill="white">2</text>
+    <rect x="180" y="320" width="400" height="120" rx="24" fill="#20c768"/>
+    <text x="380" y="392" font-size="32" font-weight="800" fill="white">一键领码</text>
+    <circle cx="500" cy="400" r="24" fill="none" stroke="white" stroke-width="5" opacity=".9"><animate attributeName="r" values="18;38;18" dur="1.4s" repeatCount="indefinite"/><animate attributeName="opacity" values="1;0;1" dur="1.4s" repeatCount="indefinite"/></circle>
+    <circle cx="100" cy="615" r="44" fill="#35c873"/><text x="100" y="630" font-size="42" font-weight="800" fill="white">3</text>
+    <rect x="180" y="555" width="400" height="120" rx="24" fill="white" stroke="#9be9b8" stroke-width="4"/>
+    <text x="380" y="608" font-size="30" font-weight="800" fill="#162238">自动复制成功</text><text x="380" y="648" font-size="22" fill="#71809a">前往活动页面粘贴使用</text>
+    <path d="M100 205v108M100 440v108" stroke="#8cdbad" stroke-width="8" stroke-linecap="round" stroke-dasharray="12 16"><animate attributeName="stroke-dashoffset" values="56;0" dur="1s" repeatCount="indefinite"/></path>
+  </g>
+</svg>
